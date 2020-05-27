@@ -1,4 +1,4 @@
-Welcome to the passpredict wiki!
+# Welcome to the passpredict wiki!
 
 
 To-Do for future releases:
@@ -7,3 +7,11 @@ To-Do for future releases:
 - Accurate computation of satellite overpasses (not including visibility conditions)
 
 **v1.0.0**
+- Compute subpoint latitude/longitude for a satellite over time
+- Compute overpasses for many satellites over a topocentric location. 
+- Compute visibility of satellite High performance in real-time non-cached computations 
+- Good method of caching and storing satellite and sun position data, potentially without additional dependencies 
+- Compute height and velocity of satellites over time 
+- High test coverage 
+- Robust benchmark tests with airspeed velocity 
+- Good documentation of code with math references 
