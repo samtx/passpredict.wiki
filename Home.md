@@ -4,7 +4,13 @@
 To-Do for future releases:
 
 **v0.1.0**
-- Accurate computation of satellite overpasses (not including visibility conditions)
+- Accurate computation of satellite overpasses
+- Visibility conditions for overpasses
+
+**v0.2.0**
+- Cache computations
+- Refine object models
+- JSON output
 
 **v1.0.0**
 - Compute subpoint latitude/longitude for a satellite over time
